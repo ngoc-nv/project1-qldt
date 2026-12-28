@@ -1,0 +1,99 @@
+.configPanel {
+  display: grid;
+  grid-template-columns: auto 0.2rem 10rem 0.2rem auto;
+  align-items: center;
+  padding: 0.2rem;
+  background-color: var(--bg-secondary-page);
+  border: 1px solid;
+  width: 100%;
+  height: 30%;
+}
+
+.sessionGrid {
+  display: grid;
+  grid-template-columns: auto repeat(2, 1fr);
+  gap: 0.2rem 0.5rem;
+  align-items: center;
+  border: 1px solid;
+  padding: 0 0.5rem;
+}
+
+.divider {
+  width: 0.2rem;
+  height: 100%;
+  background-color: var(--bg-third-page);
+}
+
+.headerBadge,
+.rowLabel,
+.breakLabel {
+  background-color: var(--lb-primary);
+  color: var(--text-primary);
+  padding: 0.45rem 0.75rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.timeInput,
+.smallInput {
+  height: 2.2rem;
+  padding: 0.25rem 0.5rem;
+  background-color: var(--bg-primary-page);
+  border: none;
+  outline: none;
+}
+
+.smallInput {
+  width: 4.5rem;
+}
+
+.periodBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.2rem;
+  border: 1px solid;
+  width: 10rem;
+  padding: 0 0.5rem;
+}
+
+.breakBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  border: 1px solid;
+}
+
+.breakRow {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.unit {
+  background-color: var(--lb-secondary);
+  font-size: 1.2rem;
+  margin-left: 0.3rem;
+}
+
+.submitWrap {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.submitBtn {
+  composes: submitBtn from "../../../shared/styles/adminControls.module.css";
+}
+
+.errorBox {
+  composes: errorBox from "../../../shared/styles/adminControls.module.css";
+}
+
+.successBox {
+  composes: successBox from "../../../shared/styles/adminControls.module.css";
+}

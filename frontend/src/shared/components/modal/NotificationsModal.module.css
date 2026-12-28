@@ -1,0 +1,157 @@
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modalCard {
+  width: 36rem;
+  height: 30rem;
+  background-color: var(--bg-secondary-page);
+  color: var(--text-primary);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  overflow: auto;
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modalTitleGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.modalTitleText {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.unreadBadge {
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background-color: var(--lb-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.modalCloseBtn {
+  border: none;
+  border-radius: 8px;
+  padding: 0.45rem 0.7rem;
+  background-color: var(--bttn-color);
+  color: #111;
+  cursor: pointer;
+}
+
+.modalTabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.modalTabBtn {
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+  background-color: var(--lb-primary);
+  color: var(--text-primary);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.modalTabActive {
+  background-color: var(--lb-secondary);
+  font-weight: 600;
+}
+
+.notifList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  overflow-y: auto;
+  padding-right: 0.15rem;
+}
+
+.notifItem {
+  background-color: var(--lb-primary);
+  border-radius: 8px;
+  padding: 0.75rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.notifUnread {
+  border-left: 0.3rem solid var(--lb-secondary);
+}
+
+.notifTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.notifTitle {
+  font-weight: 600;
+}
+
+.notifTime {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  white-space: nowrap;
+}
+
+.notifBody {
+  margin: 0;
+  font-size: 0.95rem;
+  white-space: pre-wrap;
+}
+
+.notifActions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.markReadBtn {
+  border: none;
+  border-radius: 6px;
+  padding: 0.3rem 0.65rem;
+  background-color: var(--lb-secondary);
+  color: var(--text-primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.readTag {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.notifEmpty {
+  text-align: center;
+  padding: 2rem 1rem;
+  opacity: 0.85;
+}
+
+.errorBox {
+  composes: errorBox from "../../../shared/styles/adminControls.module.css";
+}
+
+.successBox {
+  composes: successBox from "../../../shared/styles/adminControls.module.css";
+}

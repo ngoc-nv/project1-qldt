@@ -1,0 +1,53 @@
+.modalOverlay {
+  composes: modalOverlay from "../../../shared/styles/adminModal.module.css";
+}
+
+.modalBox {
+  composes: modalBox from "../../../shared/styles/adminModal.module.css";
+  height: auto;
+  width: 40rem;
+  height: 30rem;
+  padding-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.closeModalBtn {
+  composes: closeModalBtn from "../../../shared/styles/adminModal.module.css";
+}
+
+.modalHeader {
+  composes: modalHeader from "../../../shared/styles/adminModal.module.css";
+}
+
+.modalRow {
+  composes: modalRow from "../../../shared/styles/adminModal.module.css";
+  gap: 1rem;
+  padding: 0 1.5rem;
+}
+
+.modalField {
+  composes: modalField from "../../../shared/styles/adminModal.module.css";
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.disabledInput {
+  composes: disabledInput from "../../../shared/styles/adminModal.module.css";
+}
+
+.modalInput {
+  composes: modalInput from "../../../shared/styles/adminModal.module.css";
+}
+
+.submitBtn {
+  composes: submitBtn from "../../../shared/styles/adminControls.module.css";
+  align-self: center;
+}
+
+.errorBox {
+  composes: errorBox from "../../../shared/styles/adminControls.module.css";
+}
+
+.successBox {
+  composes: successBox from "../../../shared/styles/adminControls.module.css";
+}

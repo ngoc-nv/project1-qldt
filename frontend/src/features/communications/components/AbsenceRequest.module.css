@@ -1,0 +1,156 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.subTabBar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem;
+}
+
+.subTabBtn {
+  border: none;
+  padding: 0.75rem 1rem;
+  background-color: var(--lb-primary);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.subTabActive {
+  background-color: var(--lb-secondary);
+  font-weight: 600;
+}
+
+.panel {
+  background-color: var(--bg-third-page);
+  padding: 0.5rem;
+  min-height: 22rem;
+}
+
+.formStack {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Create form */
+.labelChip {
+  background-color: var(--bg-secondary-page);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.contentRow {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 11rem;
+  padding: 0.75rem;
+  border: none;
+  outline: none;
+  background-color: #fff;
+  color: #111;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+/* Shared table (compose từ adminTable.module.css) */
+.tableWrapper {
+  composes: tableWrapper from "../../../shared/styles/adminTable.module.css";
+  max-height: 25rem;
+  min-width: 100%;
+}
+
+.table {
+  composes: table from "../../../shared/styles/adminTable.module.css";
+}
+
+.tableRow {
+  cursor: default;
+}
+
+.emptyRow {
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.cellBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.7rem 0.9rem;
+  background-color: #fff;
+  color: #111;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.statusTag {
+  padding: 0.15rem 0.45rem;
+  border-radius: 0.25rem;
+  background-color: var(--lb-primary);
+  color: #111;
+  font-size: 0.78rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.rejectBtn,
+.approveBtn {
+  border: none;
+  padding: 0.45rem 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: #111;
+}
+
+.rejectBtn {
+  background-color: var(--bttn-color);
+}
+
+.approveBtn {
+  background-color: var(--lb-secondary);
+}
+
+.rejectBtn:disabled,
+.approveBtn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Actions & feedback */
+.endBtn {
+  composes: submitBtn from "../../../shared/styles/adminControls.module.css";
+  align-self: center;
+  margin-top: 0.5rem;
+}
+
+.endBtn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.errorBox {
+  composes: errorBox from "../../../shared/styles/adminControls.module.css";
+}
+
+.successBox {
+  composes: successBox from "../../../shared/styles/adminControls.module.css";
+}

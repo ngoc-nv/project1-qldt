@@ -1,0 +1,59 @@
+.tableWrapper {
+  height: 70%;
+  width: 90%;
+  overflow-y: auto;
+  overflow-x: auto;
+  background-color: var(--bg-third-page);
+  color: var(--text-secondary);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: var(--bg-secondary-page);
+  text-align: center;
+  height: 2rem;
+}
+
+.table tbody td {
+  text-align: center;
+  font-size: 14px;
+  background-color: var(--bg-primary-page);
+  border: 1px solid var(--border-color, currentColor);
+  padding: 0.65rem 0.5rem;
+  vertical-align: middle;
+}
+
+.table thead th span {
+  background-color: var(--lb-primary);
+  padding: 0.3rem 1rem;
+  font-weight: normal;
+  font-size: 1.2rem;
+  display: inline-block;
+  color: var(--text-primary);
+}
+
+.table tbody tr {
+  cursor: pointer;
+  color: var(--text-item-color);
+}
+
+.table tbody td span {
+  background-color: var(--item-color);
+  padding: 0.5rem 2rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.deleteBtn {
+  width: 1.2rem;
+  height: 1.2rem;
+  cursor: pointer;
+  vertical-align: middle;
+}
