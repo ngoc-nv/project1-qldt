@@ -1,0 +1,14 @@
+export const ATTENDANCE_STATUS = {
+  PRESENT: "PRESENT",
+  ABSENT: "ABSENT",
+  LATE: "LATE",
+};
+
+export const ABSENCE_REQUEST_STATUS = {
+  APPROVED: "APPROVED",
+  REJECTED: "REJECTED",
+};
+
+export const NOTIFICATION_STATUS = {
+  READ: "READ",
+};

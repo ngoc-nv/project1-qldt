@@ -1,0 +1,7 @@
+{
+  "watch": ["src/"],
+  "ignore": ["node_modules/"],
+  "ext": "js,json,cjs,mjs",
+  "delay": "1000",
+  "verbose": true
+}

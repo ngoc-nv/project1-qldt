@@ -1,0 +1,47 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/ngoc-nv/my-lms-project-backend#readme",
+  "bugs": {
+    "url": "https://github.com/ngoc-nv/my-lms-project-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/ngoc-nv/my-lms-project-backend.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "dev": "cross-env NODE_ENV=dev nodemon",
+    "start": "cross-env NODE_ENV=prod node src/server.js",
+    "test": "npm run test:unit",
+    "test:unit": "jest --config jest-unit-config.js",
+    "test:watch": "jest --config jest-unit-config.js --watch",
+    "test:coverage": "jest --config jest-unit-config.js --coverage",
+    "test:int": "jest --config jest-int-config.js --runInBand",
+    "test:all": "npm run test:unit && npm run test:int",
+    "migrate": "node src/database/migrate.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^10.6.1",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "jest": "^30.5.2",
+    "nodemon": "^3.1.14"
+  }
+}

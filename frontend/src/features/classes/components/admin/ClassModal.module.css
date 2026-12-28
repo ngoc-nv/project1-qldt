@@ -1,0 +1,238 @@
+.modalOverlay {
+  composes: modalOverlay from "../../../../shared/styles/adminModal.module.css";
+}
+
+.modalBox {
+  composes: modalBox from "../../../../shared/styles/adminModal.module.css";
+  width: 60rem;
+  height: 30rem;
+  max-width: none;
+  max-height: none;
+  overflow-y: auto;
+  padding-bottom: 1.5rem;
+  gap: 0.85rem;
+}
+
+.closeModalBtn {
+  composes: closeModalBtn from "../../../../shared/styles/adminModal.module.css";
+}
+
+.modalHeader {
+  composes: modalHeader from "../../../../shared/styles/adminModal.module.css";
+}
+
+.modalRow {
+  composes: modalRow from "../../../../shared/styles/adminModal.module.css";
+  gap: 1rem;
+  padding: 0 1.5rem;
+}
+
+.modalField {
+  composes: modalField from "../../../../shared/styles/adminModal.module.css";
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 2fr 2.5fr;
+  margin-bottom: 1rem;
+}
+
+.scheduleBox,
+.inlineAction {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.inlineAction {
+  flex-direction: row;
+  align-items: center;
+}
+
+.scheduleRow {
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+}
+
+.miniBtn {
+  padding: 0.3rem 0.6rem;
+  border: none;
+  border-radius: 4px;
+  background-color: var(--bttn-color);
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.disabledInput {
+  composes: disabledInput from "../../../../shared/styles/adminModal.module.css";
+  width: 100%;
+}
+
+.modalInput {
+  composes: modalInput from "../../../../shared/styles/adminModal.module.css";
+  width: 100%;
+}
+
+.submitBtn {
+  composes: submitBtn from "../../../../shared/styles/adminControls.module.css";
+  align-self: center;
+}
+
+.errorBox {
+  composes: errorBox from "../../../../shared/styles/adminControls.module.css";
+}
+
+.successBox {
+  composes: successBox from "../../../../shared/styles/adminControls.module.css";
+}
+
+.scheduleSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  width: 100%;
+}
+
+.scheduleBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.scheduleRow {
+  display: grid;
+  grid-template-columns: 15rem 7rem auto;
+  gap: 0.5rem;
+  align-items: center;
+  width: 100%;
+}
+
+.periodsInput {
+  composes: modalInput from "../../../../shared/styles/adminModal.module.css";
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.inlineAction {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.4rem;
+  width: 100%;
+}
+
+.miniBtn {
+  padding: 0.35rem 0.65rem;
+  border: none;
+  border-radius: 4px;
+  background-color: var(--bttn-color);
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+  align-self: flex-start;
+}
+.pickerWrapper {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.pickerTrigger {
+  composes: modalInput from "../../../../shared/styles/adminModal.module.css";
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pickerText {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pickerMenu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  background-color: var(--bg-secondary-page);
+  border: 1px solid var(--border-color);
+}
+
+.pickerSearchRow {
+  display: flex;
+  gap: 0.35rem;
+  padding: 0.45rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.pickerSearchInput {
+  flex: 1;
+  min-width: 0;
+  height: 2rem;
+  padding: 0 0.5rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--lb-primary);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.pickerClearBtn {
+  padding: 0 0.55rem;
+  border: none;
+  border-radius: 4px;
+  background-color: var(--bttn-color);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pickerList {
+  max-height: 11rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.pickerOption {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  width: 100%;
+  padding: 0.45rem 0.65rem;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.pickerOption:hover,
+.pickerOptionActive {
+  background-color: var(--lb-primary);
+}
+
+.pickerOptionId {
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.pickerOptionName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pickerEmpty {
+  padding: 0.65rem;
+  text-align: center;
+  font-size: 0.9rem;
+}

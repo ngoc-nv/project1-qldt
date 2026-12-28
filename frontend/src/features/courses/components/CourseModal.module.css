@@ -1,0 +1,129 @@
+.modalOverlay {
+  composes: modalOverlay from "../../../shared/styles/adminModal.module.css";
+}
+
+.modalBox {
+  composes: modalBox from "../../../shared/styles/adminModal.module.css";
+  height: auto;
+  width: 40rem;
+  height: 30rem;
+  padding-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.closeModalBtn {
+  composes: closeModalBtn from "../../../shared/styles/adminModal.module.css";
+}
+
+.modalHeader {
+  composes: modalHeader from "../../../shared/styles/adminModal.module.css";
+}
+
+.modalRow {
+  composes: modalRow from "../../../shared/styles/adminModal.module.css";
+  gap: 1rem;
+  padding: 0 1.5rem;
+}
+
+.modalField {
+  composes: modalField from "../../../shared/styles/adminModal.module.css";
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.disabledInput {
+  composes: disabledInput from "../../../shared/styles/adminModal.module.css";
+}
+
+.modalInput {
+  composes: modalInput from "../../../shared/styles/adminModal.module.css";
+}
+
+.submitBtn {
+  composes: submitBtn from "../../../shared/styles/adminControls.module.css";
+  align-self: center;
+}
+
+.errorBox {
+  composes: errorBox from "../../../shared/styles/adminControls.module.css";
+}
+
+.successBox {
+  composes: successBox from "../../../shared/styles/adminControls.module.css";
+}
+
+.multiSelect {
+  position: relative;
+  width: 100%;
+}
+
+.multiTrigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  height: auto;
+  cursor: pointer;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.85rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  gap: 0.25rem;
+  background-color: var(--bg-secondary-page);
+}
+
+.caret {
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  max-height: 12rem;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0.5rem 0;
+  list-style: none;
+  background-color: var(--bg-third-page);
+  color: #ffffff;
+  border-radius: 6px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.option:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.optionSelected {
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.emptyOption {
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #cbd5e1;
+}

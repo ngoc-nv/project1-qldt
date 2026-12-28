@@ -1,0 +1,102 @@
+.page {
+  padding: 24px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.panel {
+  width: 50rem;
+  max-width: 100%;
+  min-height: 35rem;
+  padding: 1.5rem;
+  background-color: var(--bg-secondary-page);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  box-sizing: border-box;
+}
+
+.weekdayBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.dayBtn {
+  padding: 0.55rem 1rem;
+  border: none;
+  background-color: var(--lb-primary);
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.activeDay {
+  background-color: var(--lb-secondary);
+  font-weight: 600;
+}
+
+.board {
+  flex: 1;
+  min-height: 20rem;
+  padding: 1.5rem;
+  background-color: var(--bg-third-page);
+  overflow: auto;
+  box-sizing: border-box;
+}
+
+.table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0 0.85rem;
+}
+
+.table thead th {
+  text-align: center;
+  padding-bottom: 0.5rem;
+}
+
+.table thead th span {
+  display: inline-block;
+  padding: 0.45rem 1.1rem;
+  background-color: #fff;
+  color: #111;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.table tbody td {
+  background-color: #fff;
+  color: #111;
+  text-align: center;
+  padding: 0.85rem 0.65rem;
+  font-size: 0.95rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.table tbody td span {
+  display: inline-block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.emptyCell {
+  height: 7rem;
+  color: #111;
+  font-weight: 500;
+}
+
+.errorBox {
+  composes: errorBox from "../../../shared/styles/adminControls.module.css";
+}
+
+.successBox {
+  composes: successBox from "../../../shared/styles/adminControls.module.css";
+}

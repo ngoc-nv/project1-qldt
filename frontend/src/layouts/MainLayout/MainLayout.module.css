@@ -1,0 +1,321 @@
+.shell {
+  min-height: 100vh;
+  width: 100%;
+  display: grid;
+  background-color: var(--bg-primary-page);
+}
+
+.shell[data-open="true"] {
+  grid-template-columns: 20rem minmax(0, 1fr);
+}
+
+.shell[data-open="false"] {
+  grid-template-columns: 6rem minmax(0, 1fr);
+}
+
+.sidebar {
+  height: 100%;
+  background-color: var(--bg-secondary-page);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0.75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.shell[data-open="true"] .open {
+  display: none;
+}
+
+.shell[data-open="false"] .close {
+  display: none;
+}
+.title {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.shell[data-open="true"] .title .roleBadge {
+  width: 70%;
+}
+.shell[data-open="false"] .title {
+  flex-direction: column-reverse;
+  gap: 0.5rem;
+}
+.toggleSidebar {
+  align-self: flex-end;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 2.5rem;
+  font-size: 1.15rem;
+  border-radius: 8px;
+  background-color: var(--bttn-color);
+  color: var(--text-primary);
+  cursor: pointer;
+  border: none;
+}
+
+.roleBadge {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  background-color: var(--lb-secondary);
+  color: var(--text-primary);
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.navList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  border: 1px solid;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  min-height: 3rem;
+  background-color: var(--lb-primary);
+  color: var(--text-primary);
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.navItem i {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.navItem:hover {
+  background-color: var(--lb-secondary);
+}
+
+.navItemActive {
+  background-color: var(--lb-secondary);
+  font-weight: 600;
+}
+
+.shell[data-open="false"] .roleBadge {
+  text-align: center;
+  padding: 0.5rem 0.25rem;
+  font-size: 1.1rem;
+}
+
+.shell[data-open="false"] .navItem {
+  justify-content: center;
+  padding: 0.65rem 0.25rem;
+}
+
+.shell[data-open="false"] .navItem {
+  span {
+    display: none;
+  }
+  i {
+    display: block;
+  }
+}
+
+.options {
+  border-top: 1px solid;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.15rem;
+  padding-top: 0.2rem;
+}
+
+.shell[data-open="true"] .options > div {
+  display: flex;
+  justify-content: space-around;
+  width: 80%;
+  border: 1px solid;
+}
+.shell[data-open="false"] .options > div {
+  display: flex;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.bttnStimulate {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  cursor: pointer;
+  background-color: var(--bttn-color);
+  padding: 0 0.5rem;
+  color: var(--text-primary);
+  width: fit-content;
+}
+
+.shell[data-open="false"] .bttnStimulate {
+  background-color: transparent;
+}
+
+.bttnStimulate i {
+  font-size: 1.25rem;
+}
+
+.shell[data-open="false"] .bttnStimulate i {
+  display: none;
+}
+
+.circleWrapper {
+  border: 1px solid currentColor;
+  width: 3.25rem;
+  height: 1.65rem;
+  border-radius: 999px;
+  padding: 0.15rem;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  background-color: var(--lb-primary);
+}
+
+.circle {
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 50%;
+  background-color: currentColor;
+  margin-left: auto;
+}
+
+:root[data-theme="light"] .iconLight {
+  display: none;
+}
+
+:root[data-theme="dark"] .circle {
+  margin-left: 0;
+}
+
+:root[data-theme="dark"] .iconDark {
+  display: none;
+}
+
+.actionsRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.action {
+  border: none;
+  background: var(--lb-primary);
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  padding: 0.2rem 0.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 4rem;
+}
+
+.action:hover {
+  background-color: var(--lb-secondary);
+}
+
+.logoutGroup {
+  display: flex;
+  align-items: center;
+  max-width: 65%;
+  background-color: var(--bttn-color);
+}
+
+.shell[data-open="false"] .logoutGroup select {
+  display: none;
+}
+
+.logoutSelect {
+  flex: 1;
+  max-width: 6rem;
+  background-color: transparent;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.logoutOpt {
+  background-color: var(--lb-primary);
+  color: black;
+}
+
+.content {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.footerRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.shell[data-open="false"] .footerRow {
+  flex-direction: column;
+  width: auto;
+}
+
+.logoutGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+  flex: 1;
+  min-width: 0;
+  border-radius: 8px;
+}
+
+.shell[data-open="false"] .logoutGroup {
+  flex: none;
+  width: auto;
+}
+
+.notifBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.4rem;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background-color: var(--lb-primary);
+  color: var(--text-primary);
+  font-size: 1.15rem;
+  cursor: pointer;
+  outline: none;
+  border: none;
+}
+
+.notifBtn:hover {
+  background-color: var(--lb-secondary);
+}

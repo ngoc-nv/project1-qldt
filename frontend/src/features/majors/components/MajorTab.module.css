@@ -1,0 +1,68 @@
+.tab {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50rem;
+  border: 1px solid;
+}
+
+.create {
+  height: 20rem;
+}
+
+.manage {
+  height: 30rem;
+}
+
+.field {
+  composes: field from "../../../shared/styles/adminControls.module.css";
+}
+
+.label {
+  composes: label from "../../../shared/styles/adminControls.module.css";
+}
+
+.input {
+  composes: input from "../../../shared/styles/adminControls.module.css";
+}
+
+.submitBtn {
+  composes: submitBtn from "../../../shared/styles/adminControls.module.css";
+}
+
+.errorBox {
+  composes: errorBox from "../../../shared/styles/adminControls.module.css";
+}
+
+.successBox {
+  composes: successBox from "../../../shared/styles/adminControls.module.css";
+}
+
+.searchGroup {
+  composes: searchGroup from "../../../shared/styles/adminSearch.module.css";
+}
+
+.searchBar {
+  composes: searchBar from "../../../shared/styles/adminSearch.module.css";
+}
+
+.searchInput {
+  composes: searchInput from "../../../shared/styles/adminSearch.module.css";
+}
+
+.searchBtn {
+  composes: searchBtn from "../../../shared/styles/adminSearch.module.css";
+}
+
+.tableWrapper {
+  composes: tableWrapper from "../../../shared/styles/adminTable.module.css";
+}
+
+.table {
+  composes: table from "../../../shared/styles/adminTable.module.css";
+}
+
+.deleteBtn {
+  composes: deleteBtn from "../../../shared/styles/adminTable.module.css";
+}
