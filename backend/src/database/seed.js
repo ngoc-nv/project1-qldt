@@ -1,5 +1,5 @@
 const { transactionQuery } = require("../config/db-config");
-const { hash } = require("../../src/utils/crypto-util");
+const { hashPassword } = require("../../src/utils/pw-util");
 
 const SEED_STATEMENTS = `
   INSERT INTO accounts (id, password, role, email)
@@ -13,7 +13,7 @@ const SEED_STATEMENTS = `
 async function seedDatabase() {
   try {
     console.log("[seed] Starting seed database ...");
-    const pw = await hash("1");
+    const pw = await hashPassword("1");
 
     await transactionQuery(async (client) => {
       await client.query(SEED_STATEMENTS, [pw]);
