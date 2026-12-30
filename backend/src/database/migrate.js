@@ -1,7 +1,7 @@
 const { transactionQuery } = require("../config/db-config");
 
 /**
- * Danh sách câu lệnh DDL khởi tạo ENUM và toàn bộ bảng cho cơ sở dữ liệu hệ thống LMS.
+ * Danh sách câu lệnh DDL khởi tạo ENUM và toàn bộ bảng cho cơ sở dữ liệu.
  * Thứ tự tạo bảng được sắp xếp theo phụ thuộc khóa ngoại (`FOREIGN KEY`).
  */
 const MIGRATION_STATEMENTS = `
@@ -319,8 +319,6 @@ CREATE TABLE IF NOT EXISTS notification_receivers (
 /**
  * Thực thi toàn bộ migration schema trong một transaction duy nhất.
  * Nếu có lỗi, toàn bộ thay đổi sẽ được `ROLLBACK`.
- *
- * @returns {Promise<void>}
  */
 async function runMigration() {
   try {

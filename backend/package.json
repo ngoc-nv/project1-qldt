@@ -27,7 +27,8 @@
     "test:coverage": "jest --config jest-unit-config.js --coverage",
     "test:int": "jest --config jest-int-config.js --runInBand",
     "test:all": "npm run test:unit && npm run test:int",
-    "migrate": "node src/database/migrate.js"
+    "migrate": "node src/database/migrate.js",
+    "seed": "node src/database/seed.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
