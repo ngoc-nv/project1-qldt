@@ -19,8 +19,6 @@ if (fs.existsSync(envFilePath)) {
   );
 }
 
-dotenv.config({ path: envFilePath });
-
 module.exports = {
   app: {
     port: Number.parseInt(process.env.PORT, 10),

@@ -16,7 +16,7 @@ services:
   backend:
     image: ghcr.io/${GHCR_OWNER}/${GHCR_REPO}-backend:${IMAGE_TAG:-latest}
     env_file:
-      - ./.env
+      - backend/.env.dev
     environment:
       DB_HOST: db
     depends_on:
